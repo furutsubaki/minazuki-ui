@@ -31,7 +31,7 @@
     "@vue/tsconfig": "^0.5",
     "npm-run-all2": "^6",
     "typescript": "~5.8",
-    "vite": "^6",
+    "vite": "^7",
     "vue-tsc": "^2"
   }
 }
